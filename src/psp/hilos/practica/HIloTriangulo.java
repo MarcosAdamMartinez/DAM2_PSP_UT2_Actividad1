@@ -2,11 +2,15 @@ package psp.hilos.practica;
 
 public class HIloTriangulo extends Thread{
 
-    float lado1, lado2, lado3;
+    public void run(float base, float altura){
+        float resultado=0;
 
-    public void run(){
+        for (int i = 0; i < altura; i++){
+            resultado += base;
+        }
+        resultado = resultado/2;
 
-        System.out.println();
+        System.out.println("El area es: "+resultado);
 
     }
 
